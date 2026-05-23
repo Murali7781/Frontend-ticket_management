@@ -30,7 +30,7 @@ const registerSchema = z.object({
 
 type RegisterSchemaType = z.infer<typeof registerSchema>;
 
-export default function RegisterForm() {c
+export default function RegisterForm() {
   const router = useRouter();
   const { login } = useAuthStore();
   
